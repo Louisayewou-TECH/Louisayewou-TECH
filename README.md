@@ -1,16 +1,22 @@
-## Hi there 👋
+# Salut, moi c'est Louis AYEWOU 👋
 
-<!--
-**Louisayewou-TECH/Louisayewou-TECH** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiant en développement d'applications. Je conçois des solutions web et mobiles utiles et évolutives.
 
-Here are some ideas to get you started:
+## 🛠️ Compétences en développement
+- **Web :** HTML, CSS, JavaScript, PHP
+- **Mobile :** Flutter
+- **Bases de données :** SQL
+- **Outils :** Git, GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Mes projets
+| Projet | Domaine | Statut |
+|---|---|---|
+| Site web personnel | Web | À venir |
+| Gestion de tâches | Application | À venir |
+| Gestion des étudiants | Application et base de données | À venir |
+| API REST | Backend | À venir |
+| Boutique en ligne | Web | À venir |
+| Laboratoire réseau | Réseau | À venir |
+
+## 📍 Localisation
+Lomé, Togo

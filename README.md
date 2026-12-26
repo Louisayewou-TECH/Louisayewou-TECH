@@ -11,7 +11,7 @@
 ## 🚀 Mes projets
 | Projet | Domaine | Statut |
 |---|---|---|
-| Site web personnel | Web | Terminé |
+| [Site web personnel](https://louisayewou-tech.github.io) | Web | ✅ Terminé |
 | Gestion de tâches | Application | À venir |
 | Gestion des étudiants | Application et base de données | À venir |
 | API REST | Backend | À venir |
